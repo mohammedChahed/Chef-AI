@@ -17,4 +17,4 @@ Built with **React** and powered by **Hugging Face API (Mistral model)**.
 ## ⚙️ Setup
 1. Clone this repository:
    ```bash
-   git clone https://github.com/yourusername/recipe-chef.git
+   https://github.com/mohammedChahed/Chef-AI.git
